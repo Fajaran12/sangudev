@@ -45,24 +45,24 @@ experienceApp.innerHTML = `
     <span>(021) 8241-8055 · info@samudranayaka.co.id · samudranayaka.co.id</span>
   </div>
   <header>
-    <a class="logo" href="sangu-website-updated.html#home">
+    <a class="logo" href="index.html#home">
       <img src="assets/images/logo-pt-samudranayaka-grahaunggul-sangu.png" alt="Logo PT Samudranayaka Grahaunggul (SANGU)">
     </a>
     <button class="menu" id="menuBtn" aria-label="Buka navigasi">☰</button>
     <nav id="nav">
-      <a href="sangu-website-updated.html#home">Beranda</a>
-      <a href="sangu-website-updated.html#about">Tentang Kami</a>
-      <a href="sangu-website-updated.html#services">Layanan</a>
-      <a class="active" href="sangu-website-updated.html#projects">Portofolio</a>
-      <a href="sangu-website-updated.html#values">Keberlanjutan</a>
-      <a href="sangu-website-updated.html#career">Karier</a>
-      <a href="sangu-website-updated.html#articles">Artikel</a>
-      <a href="sangu-website-updated.html#faq">FAQ</a>
-      <a href="sangu-website-updated.html#contact">Hubungi Kami</a>
+      <a href="index.html#home">Beranda</a>
+      <a href="index.html#about">Tentang Kami</a>
+      <a href="index.html#services">Layanan</a>
+      <a class="active" href="index.html#projects">Portofolio</a>
+      <a href="index.html#values">Keberlanjutan</a>
+      <a href="index.html#career">Karier</a>
+      <a href="index.html#articles">Artikel</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#contact">Hubungi Kami</a>
     </nav>
     <div class="nav-cta" style="display:flex;gap:8px;align-items:center">
-      <a class="btn btn-line" href="sangu-website-updated.html#contact">Portal Pelanggan</a>
-      <a class="btn btn-navy" href="sangu-website-updated.html#contact">Minta Penawaran ↗</a>
+      <a class="btn btn-line" href="index.html#contact">Portal Pelanggan</a>
+      <a class="btn btn-navy" href="index.html#contact">Minta Penawaran ↗</a>
     </div>
   </header>
   <main>
@@ -74,7 +74,7 @@ experienceApp.innerHTML = `
           <p>${selectedExperience.description}</p>
           <div class="hero-actions">
             <a class="btn btn-green" href="#experienceGallery">Lihat dokumentasi <span>↓</span></a>
-            <a class="btn btn-white" href="sangu-website-updated.html#projects">Semua Pengalaman</a>
+            <a class="btn btn-white" href="index.html#projects">Semua Pengalaman</a>
           </div>
         </div>
       </section>
@@ -121,14 +121,14 @@ experienceApp.innerHTML = `
         </div>
       </section>
       <section class="section">
-        <a class="service-detail-link" href="sangu-website-updated.html#projects">← Kembali ke Pengalaman Kami</a>
+        <a class="service-detail-link" href="index.html#projects">← Kembali ke Pengalaman Kami</a>
       </section>
     ` : `
       <section class="section service-not-found">
         <div class="kicker">PENGALAMAN SANGU</div>
         <h1>Pengalaman tidak ditemukan</h1>
         <p class="sub">Silakan pilih pengalaman yang ingin dilihat dari halaman utama.</p>
-        <a class="btn btn-navy" href="sangu-website-updated.html#projects">Pilih Pengalaman</a>
+        <a class="btn btn-navy" href="index.html#projects">Pilih Pengalaman</a>
       </section>
     `}
   </main>
@@ -138,13 +138,13 @@ experienceApp.innerHTML = `
         <img class="foot-logo" src="assets/images/logo-pt-samudranayaka-grahaunggul-sangu.png" alt="SANGU">
         <p>PT Samudranayaka Grahaunggul<br>Solusi terintegrasi untuk kebutuhan bisnis dan operasional.</p>
       </div>
-      <div><h4>Perusahaan</h4><a href="sangu-website-updated.html#about">Tentang Kami</a><br><a href="sangu-website-updated.html#projects">Portofolio</a><br><a href="sangu-website-updated.html#career">Karier</a></div>
-      <div><h4>Layanan</h4><a href="sangu-website-updated.html#services">Lihat Semua Layanan</a></div>
+      <div><h4>Perusahaan</h4><a href="index.html#about">Tentang Kami</a><br><a href="index.html#projects">Portofolio</a><br><a href="index.html#career">Karier</a></div>
+      <div><h4>Layanan</h4><a href="index.html#services">Lihat Semua Layanan</a></div>
       <div><h4>Kontak</h4><p>Jakarta & Bekasi<br>+62-21-8241-8055<br>samudranayaka.co.id</p></div>
     </div>
     <div class="footbottom">
       <span>© PT Samudranayaka Grahaunggul. Hak cipta dilindungi.</span>
-      <a href="sangu-website-updated.html#home">Kembali ke Beranda</a>
+      <a href="index.html#home">Kembali ke Beranda</a>
     </div>
   </footer>
 `;

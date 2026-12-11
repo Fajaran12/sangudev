@@ -1,0 +1,11 @@
+.project-title-link{color:inherit;text-decoration:none}
+.project-title-link:hover{color:var(--green)}
+.project-detail-link{display:inline-block;margin-top:12px;color:#668700;font-size:12px;font-weight:850;text-decoration:none}
+.project-detail-link:hover{text-decoration:underline}
+.experience-page-hero{min-height:420px}
+.experience-page-hero .hero-inner{max-width:850px}
+.experience-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.experience-photo{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#fff}
+.experience-photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.experience-photo-placeholder{min-height:220px;display:grid;place-items:center;border:1px dashed #b9c9d4;border-radius:16px;background:linear-gradient(135deg,#f3f7f8,#e8eef1);color:#647789;text-align:center;font-size:13px;font-weight:750;line-height:1.6}
+@media(max-width:740px){.experience-page-hero{min-height:500px}.experience-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.experience-photo-placeholder{min-height:190px}}
